@@ -180,7 +180,7 @@ def simulated_vision_analysis(img_type="exterior", year=1985):
             "No significant shear or flexural cracks detected on visible interior columns/beams.",
             "Moisture and corrosion indicators remain low."
         ]
-        summary = "Interior imaging captures hidden structural risks missed by exterior-only or satellite-based platforms (e.g., ZestyAI)."
+        summary = "Interior imaging captures hidden structural risks missed by exterior-only or satellite-based platforms. "
 
     return {
         "risk_score": min(100, max(5, base + np.random.randint(-7, 11))),
